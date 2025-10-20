@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Pollito Inteligente",
+    "price": 25,
+    "image": "/images/pollito1.jfif",
+    "category": "pollito",
+    "stock": 15,
+    "description": "Adorable pollito recién nacido"
+  },
+  {
+    "id": 2,
+    "name": "Pollito Aventurero",
+    "price": 35,
+    "image": "/images/pollo4.jfif",
+    "category": "pollito",
+    "stock": 8,
+    "description": "Pollito fashionista con estilo"
+  },
+  {
+    "id": 3,
+    "name": "Pollito Bautizo",
+    "price": 20,
+    "image": "/images/pollito2.jfif",
+    "category": "pollito",
+    "stock": 20,
+    "description": "El pollito más tierno"
+  },
+  {
+    "id": 4,
+    "name": "Pingüino Girasol",
+    "price": 45,
+    "image": "/images/Pinguino1.jfif",
+    "category": "pinguino",
+    "stock": 12,
+    "description": "Majestuoso pingüino antártico"
+  },
+  {
+    "id": 5,
+    "name": "Pollito Ranita",
+    "price": 50,
+    "image": "/images/pollito6.jfif",
+    "category": "pollito",
+    "stock": 5,
+    "description": "Edición especial dorada"
+  },
+  {
+    "id": 6,
+    "name": "Pingüinos Novios",
+    "price": 180,
+    "image": "/images/pinguno3.jfif",
+    "category": "pinguino",
+    "stock": 18,
+    "description": "Pingüino pequeñito adorable"
+  },
+  {
+    "id": 7,
+    "name": "Pollito K-Chiken",
+    "price": 28,
+    "image": "/images/pollo3.jfif",
+    "category": "pollito",
+    "stock": 10,
+    "description": "Pollito de plumas naranjas"
+  },
+  {
+    "id": 8,
+    "name": "Pingüino Caperucita",
+    "price": 60,
+    "image": "/images/pinguno2.jfif",
+    "category": "pinguino",
+    "stock": 3,
+    "description": "El rey de los pingüinos"
+  },
+  {
+    "id": 9,
+    "name": "Pollito Oruga",
+    "price": 75,
+    "image": "/images/pollito5.jfif",
+    "category": "pollito",
+    "stock": 6,
+    "description": "Set familiar completo"
+  }
+]
